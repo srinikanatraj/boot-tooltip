@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Bootstrap Tooltip Project</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- Bootstrap CSS -->
+  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+
+  <!-- JS -->
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.16.0/umd/popper.min.js"></script>
+  <script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+
+</head>
+
+<body class="bg-light">
+
+<div class="container mt-4 text-center">
+
+  <h2 class="mb-4">💬 Bootstrap Tooltip Project</h2>
+
+  <!-- 1. Basic Tooltip -->
+  <h4>1. Basic Tooltip</h4>
+  <a href="#" data-toggle="tooltip" title="Basic tooltip">Hover me</a>
+
+  <br><br>
+
+  <!-- 2. Tooltip Positions -->
+  <h4>2. Tooltip Positions</h4>
+  <button class="btn btn-primary" data-toggle="tooltip" data-placement="top" title="Top">
+    Top
+  </button>
+
+  <button class="btn btn-success" data-toggle="tooltip" data-placement="bottom" title="Bottom">
+    Bottom
+  </button>
+
+  <button class="btn btn-warning" data-toggle="tooltip" data-placement="left" title="Left">
+    Left
+  </button>
+
+  <button class="btn btn-danger" data-toggle="tooltip" data-placement="right" title="Right">
+    Right
+  </button>
+
+  <br><br>
+
+  <!-- 3. Tooltip on Buttons & Links -->
+  <h4>3. Tooltip on Different Elements</h4>
+  <button class="btn btn-info" data-toggle="tooltip" title="Button Tooltip">
+    Button Hover
+  </button>
+
+  <a href="#" data-toggle="tooltip" title="Link Tooltip">
+    Link Hover
+  </a>
+
+  <br><br>
+
+  <!-- 4. HTML Tooltip -->
+  <h4>4. HTML Tooltip</h4>
+  <button class="btn btn-dark" data-toggle="tooltip" data-html="true"
+    title="<b>Bold</b> and <i>Italic</i> text">
+    HTML Tooltip
+  </button>
+
+  <br><br>
+
+  <!-- 5. Click Trigger -->
+  <h4>5. Click Trigger</h4>
+  <button class="btn btn-primary" data-toggle="tooltip" data-trigger="click"
+    title="Click triggered tooltip">
+    Click Me
+  </button>
+
+  <br><br>
+
+  <!-- 6. Delay Tooltip -->
+  <h4>6. Delay Tooltip</h4>
+  <button class="btn btn-secondary" data-toggle="tooltip"
+    data-delay='{"show":500,"hide":200}'
+    title="Delayed tooltip">
+    Hover with Delay
+  </button>
+
+  <br><br>
+
+  <!-- 7. No Animation -->
+  <h4>7. No Animation</h4>
+  <button class="btn btn-warning" data-toggle="tooltip"
+    data-animation="false"
+    title="No animation tooltip">
+    No Animation
+  </button>
+
+</div>
+
+<!-- Enable Tooltips -->
+<script>
+$(document).ready(function(){
+  $('[data-toggle="tooltip"]').tooltip();
+});
+</script>
+
+</body>
+</html>
